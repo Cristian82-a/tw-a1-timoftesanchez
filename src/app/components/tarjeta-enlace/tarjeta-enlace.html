@@ -1,0 +1,28 @@
+<a
+  [href]="enlace().url"
+  target="_blank"
+  rel="noopener noreferrer"
+  class="group flex w-full items-center gap-4 rounded-2xl p-4 shadow-sm ring-1 transition duration-200 hover:-translate-y-0.5 hover:shadow-lg focus:outline-none focus-visible:ring-4 focus-visible:ring-emerald-400"
+  [class]="enlace().destacado
+    ? 'bg-gradient-to-r from-emerald-500 to-cyan-600 text-white ring-transparent'
+    : 'bg-white text-slate-800 ring-slate-200 dark:bg-slate-900 dark:text-slate-100 dark:ring-slate-800'"
+>
+  <span
+    class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl text-2xl"
+    [class]="enlace().destacado ? 'bg-white/20' : 'bg-slate-100 dark:bg-slate-800'"
+  >
+    {{ enlace().icono }}
+  </span>
+
+  <span class="flex-1 text-left">
+    <span class="block font-bold">{{ enlace().titulo }}</span>
+    <span
+      class="block text-sm"
+      [class]="enlace().destacado ? 'text-emerald-50' : 'text-slate-500 dark:text-slate-400'"
+    >
+      {{ enlace().descripcion }}
+    </span>
+  </span>
+
+  <span class="text-xl transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true">→</span>
+</a>

@@ -1,0 +1,9 @@
+<nav class="w-full" aria-label="Mis enlaces">
+  <ul class="flex flex-col gap-3">
+    @for (enlace of enlaces; track enlace.url) {
+      <li>
+        <app-tarjeta-enlace [enlace]="enlace" />
+      </li>
+    }
+  </ul>
+</nav>
