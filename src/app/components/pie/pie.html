@@ -1,0 +1,25 @@
+<footer class="flex w-full flex-col items-center gap-4 pt-4 text-center">
+  <ul class="flex gap-3">
+    @for (red of redes; track red.nombre) {
+      <li>
+        <a
+          [href]="red.url"
+          target="_blank"
+          rel="noopener noreferrer"
+          [attr.aria-label]="red.nombre"
+          [title]="red.nombre"
+          class="flex h-11 w-11 items-center justify-center rounded-full bg-white text-xl shadow-sm ring-1 ring-slate-200 transition hover:-translate-y-1 hover:ring-emerald-400 focus:outline-none focus-visible:ring-4 focus-visible:ring-emerald-400 dark:bg-slate-900 dark:ring-slate-800"
+        >
+          {{ red.icono }}
+        </a>
+      </li>
+    }
+  </ul>
+
+  <p class="text-sm text-slate-500 dark:text-slate-400">
+    Hecho con Angular y Tailwind CSS
+  </p>
+  <p class="text-xs text-slate-400 dark:text-slate-500">
+    © {{ anio }} Cristian Timofte Sánchez · Proyecto académico DIW
+  </p>
+</footer>
